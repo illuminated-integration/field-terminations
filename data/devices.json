@@ -15,7 +15,7 @@
       "Black is never hot.",
       "Red/White pair: Red to pin 2, White to pin 3. White/Black pair: White to pin 2."
     ],
-    "source": "AES14 + house standard (flipbook card 02)",
+    "source": "AES14 + II standard (flipbook card 02)",
     "updated": "2026-10-30"
   },
   {
@@ -36,8 +36,31 @@
       "Wire colors are for Belden 9729. Keep each black with its own pair.",
       "Terminate the last device with 120 ohms across pins 2 and 3."
     ],
-    "source": "ANSI E1.11 + house standard (flipbook cards 06-07)",
+    "source": "ANSI E1.11 + II standard (flipbook cards 06-07)",
     "updated": "2026-10-30"
+  },
+  {
+    "id": "westpenn-da252402-dmx-xlr5",
+    "title": "West Penn DA252402 for DMX (5-pin XLR)",
+    "manufacturer": "West Penn Wire",
+    "model": "DA252402",
+    "category": "Lighting",
+    "connector": "XLR-5",
+    "pins": [
+      { "pin": "1", "signal": "Common (both drains)", "wire": "Drain" },
+      { "pin": "2", "signal": "Data 1 -", "wire": "Blue (red foil)" },
+      { "pin": "3", "signal": "Data 1 +", "wire": "White/Blue (red foil)" },
+      { "pin": "4", "signal": "Data 2 -", "wire": "Orange (green foil)" },
+      { "pin": "5", "signal": "Data 2 +", "wire": "White/Orange (green foil)" }
+    ],
+    "notes": [
+      "Go by the foil: the blue pair is in red foil, the orange pair is in green foil.",
+      "White-striped wire = +, solid color = -. Same rule as DMX over Cat.",
+      "3-pin XLR: use the blue (red foil) pair on pins 1-3; fold back the orange pair.",
+      "2-pair 24 AWG, individually foil-shielded, 110 ohm, CMP plenum."
+    ],
+    "source": "West Penn DA252402 spec + II standard (flipbook card 08)",
+    "updated": "2026-12-14"
   },
   {
     "id": "std-dmx-rj45",
@@ -58,7 +81,7 @@
       "Not every vendor follows E1.27-2. Check the manual for pixel and show-control gear.",
       "DMX on Cat cable is not Ethernet. Never patch it into a switch."
     ],
-    "source": "ANSI E1.27-2 (flipbook card 09)",
+    "source": "ANSI E1.27-2 (flipbook card 10)",
     "updated": "2026-10-30"
   },
   {
@@ -82,7 +105,7 @@
       "Plug view: contacts toward you, latch away, pin 1 on the left.",
       "Untwist no more than 13 mm (1/2 in)."
     ],
-    "source": "TIA-568 (flipbook card 10)",
+    "source": "TIA-568 (flipbook card 11)",
     "updated": "2026-10-30"
   },
   {
@@ -101,7 +124,7 @@
       "Cross TX and RX between devices. Ground to ground.",
       "No response? Swap TX/RX first, then check baud, parity and stop bits."
     ],
-    "source": "Flipbook card 13",
+    "source": "Flipbook card 14",
     "updated": "2026-10-30"
   },
   {
@@ -119,7 +142,7 @@
     ],
     "notes": [
       "Bi-amp assignment is common, not universal. Check the speaker manual.",
-      "NEVER use ferrules (house rule, flipbook card 05)."
+      "NEVER use ferrules (II standard, flipbook card 05)."
     ],
     "source": "Flipbook card 05",
     "updated": "2026-10-30"
