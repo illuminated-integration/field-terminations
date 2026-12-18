@@ -174,5 +174,102 @@
     ],
     "source": "Blackmagic GPI Tally",
     "updated": "2026-10-30"
+  },
+  {
+    "id": "etc-sc1008-terminals",
+    "title": "ETC SC1008 BCELTS: terminals",
+    "manufacturer": "ETC",
+    "model": "SC1008 BCELTS",
+    "category": "Lighting",
+    "connector": "Terminal strip 1-12",
+    "pins": [
+      { "pin": "1", "signal": "Load hot", "wire": "Black" },
+      { "pin": "2", "signal": "Load neutral", "wire": "White" },
+      { "pin": "3", "signal": "Sense hot: uncontrolled normal, before the switch", "wire": "Black" },
+      { "pin": "4", "signal": "Sense neutral", "wire": "White" },
+      { "pin": "5", "signal": "Normal hot: after the switch / dimmer", "wire": "Black" },
+      { "pin": "6", "signal": "Normal neutral", "wire": "White" },
+      { "pin": "7", "signal": "Emergency panel hot", "wire": "Black" },
+      { "pin": "8", "signal": "Emergency panel neutral", "wire": "White" },
+      { "pin": "9", "signal": "0-10 V + to ballast", "wire": "Purple" },
+      { "pin": "10", "signal": "0-10 V + from controller", "wire": "Purple" },
+      { "pin": "11", "signal": "Fire alarm + (dry contact)" },
+      { "pin": "12", "signal": "Fire alarm - (dry contact)" }
+    ],
+    "notes": [
+      "Switched load: sense 3 from the hot before the switch, normal 5 after it. Jumper 4 to 6 unless sense has its own neutral.",
+      "Simple transfer (always on): jumpers 3 to 5 and 4 to 6. ETC rack: sense 3/4 from a tap kit, no jumpers.",
+      "Fire alarm is dry contact only. Set NC: S1-1 ON, S1-2 OFF. Normally closed, always.",
+      "0-10 V gray common runs controller to ballast, not through the SC1008. The relay opens in emergency, so fixtures go full.",
+      "Terminals 1-8: 10-18 AWG, strip 3/8 in, 10 in-lb. Terminals 9-12: stranded only, strip 1/4 in, 4 in-lb.",
+      "The guide's text lists emergency as 6H/7N in two places; the drawings and terminal labels are 7H/8N."
+    ],
+    "manuals": [
+      { "title": "SC1008 BCELTS installation guide rev G", "file": "media/etc-sc1008-terminals/manual.pdf", "page": "6" }
+    ],
+    "source": "ETC SC1008 installation guide rev G + II standard (flipbook card 16)",
+    "updated": "2026-12-18"
+  },
+  {
+    "id": "etc-ebdk-contacts",
+    "title": "ETC EBDK: contact block",
+    "manufacturer": "ETC",
+    "model": "Emergency Bypass Detection Kit",
+    "category": "Lighting",
+    "connector": "Spring terminal block",
+    "pins": [
+      { "pin": "1", "signal": "Output 1: Closed In Emergency (NO)" },
+      { "pin": "2", "signal": "Output 1: Common" },
+      { "pin": "3", "signal": "Output 1: Open In Emergency (NC, use this)" },
+      { "pin": "4", "signal": "Output 2: Closed In Emergency (NO)" },
+      { "pin": "5", "signal": "Output 2: Common" },
+      { "pin": "6", "signal": "Output 2: Open In Emergency (NC, use this)" },
+      { "pin": "7", "signal": "Output 3: Closed In Emergency (NO)" },
+      { "pin": "8", "signal": "Output 3: Common" },
+      { "pin": "9", "signal": "Output 3: Open In Emergency (NC, use this)" },
+      { "pin": "10", "signal": "Ext. switch: V out" },
+      { "pin": "11", "signal": "Ext. switch: Input" },
+      { "pin": "12", "signal": "Fire alarm: Input" },
+      { "pin": "13", "signal": "Fire alarm: V out" },
+      { "pin": "14", "signal": "Fire alarm: Common" }
+    ],
+    "notes": [
+      "Positions are counted top to bottom on the contact block.",
+      "To a DEBC or rack: Open In Emergency + Common, and set that input to NC. Normally closed, always.",
+      "Fire alarm, dry contact: Input + V out. 12 V from the fire alarm: Input + Common. NC loop only.",
+      "Factory jumper Input to V out on the fire alarm terminals: pull it only when you land fire alarm wires.",
+      "Ext. switch: up to 2 NC reset switches in series, 500 ft max. Strip 10 mm.",
+      "Test: turn the EBDK breaker off."
+    ],
+    "manuals": [
+      { "title": "EBDK installation guide rev K", "file": "media/etc-ebdk-contacts/manual.pdf", "page": "8" }
+    ],
+    "source": "ETC EBDK installation guide rev K + II standard (flipbook card 17)",
+    "updated": "2026-12-18"
+  },
+  {
+    "id": "etc-debc-panic-in",
+    "title": "ETC DEBC: panic input (J4)",
+    "manufacturer": "ETC",
+    "model": "DMX Emergency Bypass Controller",
+    "category": "Lighting",
+    "connector": "PANIC IN J4, 3-pin",
+    "pins": [
+      { "pin": "1", "signal": "V OUT: dry contact" },
+      { "pin": "2", "signal": "INPUT: dry contact, or +12 V" },
+      { "pin": "3", "signal": "COM: +12 V common" }
+    ],
+    "notes": [
+      "Dry contact: V OUT + INPUT. +12 VDC: INPUT + COM. Pin 1 has the triangle on the board.",
+      "From an EBDK: Open In Emergency + Common to V OUT + INPUT, and set DIP 2 ON (NC). Normally closed, always.",
+      "The DEBC ships set to NO (all DIPs off). Flip DIP 2 before you close it up.",
+      "DIP 1 ON = recorded look, OFF = all 512 full. DIPs 3/4 exit delay: off/off now, off/on 10 s, on/off 30 s, on/on 10 min.",
+      "DMX IN J8, OUT/THRU J9 (passes DMX when unpowered). Test button ignores the exit delay."
+    ],
+    "manuals": [
+      { "title": "DEBC installation guide rev C", "file": "media/etc-debc-panic-in/manual.pdf", "page": "4" }
+    ],
+    "source": "ETC DEBC installation guide rev C + II standard (flipbook card 18)",
+    "updated": "2026-12-18"
   }
 ]
