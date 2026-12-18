@@ -10,3 +10,5 @@ Printable copies of the 20-card field flipbook: audio, lighting and DMX cable, n
 **Printing:** set scaling to **100% / Actual size** (not "Fit to page"), and turn on background graphics if your printer dialog asks. Punch the circle in each card's top-left corner and put them on a binder ring.
 
 **Updating:** the cards are designed in the [Field Termination Flipbook design canvas](https://claude.ai/artifact/RkbDm7Z4pHuZXdyAuo8xz7) (20 artboards, 4×6 in). After editing them there, export new PDFs and replace these two files with the same names, so links from the site keep working.
+
+When you replace these PDFs, also change the `?v=` tag on the two flipbook links in `index.html` (for example to the new Rev code). Otherwise phones and browsers that opened the old file can keep showing it.
